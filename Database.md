@@ -2,7 +2,7 @@ Currently, the application uses mysql db to store data. The [data_analysis_tool]
 
 The database schema is as below:
 
-<img src= "<img src= "https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/_img/db_schema.png" width="900" height="350">" width="900" height="350">
+<img src= "https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/_img/db_schema.png" width="850" height="500">" 
 
 There is a [script](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/Data_analysis_tool/db_scripts/CREATE_schema_tables.sql) in the repo that can be used to create the database and the corresponding table. 
 
