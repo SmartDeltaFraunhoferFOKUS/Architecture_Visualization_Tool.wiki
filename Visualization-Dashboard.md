@@ -48,3 +48,4 @@ The *About* tab provides details like the version number and the link to the dev
 Perhaps, the most important tab, which shows the visualization components, is the dashboard tab. The details about this are in the following section. 
 
 #### a. The Dashboard tab
+The Dashboard tab provides various components that can be used to select processed data (files and folders) to display the corresponding views. The diagrams are rendered once the user selects desired file or folder.
