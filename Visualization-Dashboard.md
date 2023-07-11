@@ -4,9 +4,9 @@ This page provides an overview of the different types of visualizations availabl
 1. [Where does the dashboard get the data from?](#2-where-does-the-dashboard-get-the-data-from)
 1. [The visualization dashboard](#3-the-visualization-dashboard)  
 
-   a. [The Dashboard tab](#the-dashboard-tab)
+   a. [The Dashboard tab](#a-the-dashboard-tab)
 
-   b. [The Settings tab](#the-dashboard-tab)
+   b. [The Settings tab](#a-the-dashboard-tab)
 
 1. Further development?
 
