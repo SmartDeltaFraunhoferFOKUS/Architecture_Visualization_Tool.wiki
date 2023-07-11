@@ -49,3 +49,5 @@ Perhaps, the most important tab, which shows the visualization components, is th
 
 #### a. The Dashboard tab
 The Dashboard tab provides various components that can be used to select processed data (files and folders) to display the corresponding views. The diagrams are rendered once the user selects desired file or folder.
+
+![combobox_folders](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/958e7b5e-06af-4125-9a21-3ebbcd9bb9e0)
