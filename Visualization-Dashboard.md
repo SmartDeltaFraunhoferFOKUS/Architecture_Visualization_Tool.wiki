@@ -1,7 +1,7 @@
 This page provides an overview of the different types of visualizations available on the dashboard. Please follow the following index for finding relevant content on this page:
 
 1. [Dashboard as a web application](#1-dashboard-as-a-web-application)
-1. [Where does the dashboard get the data from?](#where-does-the-dashboard-get-the-data-from)
+1. [Where does the dashboard get the data from?](#database-connection)
 1. Current visualization components.  
 
    a. Folder-selection  
