@@ -4,7 +4,7 @@
 
 **What the wiki does not contain:** Instructions on how to run the application, setup info, or overall workflows. For this, please follow the relevant readmes listed below.
 
-* Overview of the app and how to run a pre-pared demo using docker-compose: Please find readme [here](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool#readme).  
+* Overview of the app and how to run a prepared demo using docker-compose: Please find readme [here](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool#readme).  
 * Setting up the data analysis and population tool: Please find readme [here](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/Data_analysis_tool/README.md).    
 * Setting up the visualization dashboard: Please find readme [here](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/Visualization_dashboard/README.md)  
 
