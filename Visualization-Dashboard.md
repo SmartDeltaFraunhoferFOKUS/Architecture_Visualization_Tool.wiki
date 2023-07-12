@@ -4,7 +4,7 @@ This page provides an overview of the different types of visualizations availabl
 1. [Where does the dashboard get the data from?](#2-where-does-the-dashboard-get-the-data-from)
 1. [The visualization dashboard](#3-the-visualization-dashboard)  
 
-   a. [The Dashboard tab](#a-the-dashboard-tab)
+   a. [The Dashboard tab](#31-the-dashboard-tab)
 
    b. [The Settings tab](#a-the-dashboard-tab)
 
@@ -36,8 +36,7 @@ One of the properties of Streamlit is that whenever anything changes in the UI, 
 
 The dashboard offers a tabbed view to provide an intuitive navigation across different types of visualization components and configurations. The diagram below shows the landing page.
 
-
-![main_ui_mock](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/209d55d6-7d29-41bf-b8c4-6eec14efa96f)
+![main_ui_new](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/32299681-26c2-4185-a159-0c7f3260a1f8)
 
 As can be seen from the diagram. There are three main tabs: Dashboard [1], Settings [2], and About [3]. *Settings* provides details about database connection and currently connected user. More details about this on a separate [section]. 
 
@@ -47,7 +46,38 @@ The *About* tab provides details like the version number and the link to the dev
 
 Perhaps, the most important tab, which shows the visualization components, is the dashboard tab. The details about this are in the following section. 
 
-#### a. The Dashboard tab
-The Dashboard tab provides various components that can be used to select processed data (files and folders) to display the corresponding views. The diagrams are rendered once the user selects desired file or folder.
+#### 3.1. The Dashboard tab
+The Dashboard tab provides an interactive environment where users are able to visualize various diagrams for the selected entity. It has the following visualization components:
+
+#### 3.1.1. Folder selection combo box.
 
 ![combobox_folders](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/958e7b5e-06af-4125-9a21-3ebbcd9bb9e0)
+
+The combo box lists all processed folders from the database. Users can select the desired folder to view processed files and their related visualizations. By default, the most recently processed folder is selected.  
+
+#### 3.1.2. File-level and Folder-level views.
+
+The selection of a folder populates file-level [5] and folder-level views [6] in two separate tabs.
+
+##### 3.1.2.1. File-level view: 
+
+The file-level view incorporates all the diagrams that are generated per-file level, along with a file list grid-view [7]. Below is a brief descripton of various components available in the file-level view:
+
+###### File-list grid view:
+The file-list grid view shows all files within the selected folder with their metadata. The file-list grid view has following columns:
+  1. *Fileid*: A unique id generated for each file during data discovery by the data analysis tool. 
+  2. *File name*: Name of the file
+  3. *Created date*: File created date
+  4. *Modified date*: File modified date
+  5. *File size*: Filesize in KB
+  6. *Similarity count*: Counts the number of log files within the selected folder that are more than 95% similar to the current file.
+
+Users can select a single file at a time to view its related diagrams. The purpose of the grid is to also incorporate other quality metrics related to each file. 
+
+###### Run-time view:
+Upon selection of a file from the grid, a run-time view is generated below the grid. This view shows interaction among various components within the system captured by the selected log file in the form of a sequence diagram. 
+
+For instance, the figure below shows the run-time view of a Knuth elevator operation captured by the selected log file. 
+![sequence_diagram](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/aaee4b36-580e-4808-9268-b4e5645619e9)
+
+
