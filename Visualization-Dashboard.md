@@ -34,12 +34,12 @@ One of the properties of Streamlit is that whenever anything changes in the UI, 
 ### 3. The visualization dashboard
 ***
 
-The dashboard offers a tabbed view to provide more user-friendly and intuitive navigation across different types of visualization components and configurations. The diagram below shows the landing page.
+The dashboard offers a tabbed view to provide an intuitive navigation across different types of visualization components and configurations. The diagram below shows the landing page.
 
 
 ![main_ui_mock](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/209d55d6-7d29-41bf-b8c4-6eec14efa96f)
 
-As can be seen from the diagram. There are three main tabs [1, 2, 3]: Dashboard [1], Settings [2], and About [3]. *Settings* provides details about database connection and currently connected user. More details about this on a separate [section]. 
+As can be seen from the diagram. There are three main tabs: Dashboard [1], Settings [2], and About [3]. *Settings* provides details about database connection and currently connected user. More details about this on a separate [section]. 
 
 The *About* tab provides details like the version number and the link to the development repository on GitHub. Below is a sample screenshot from this tab.
 
