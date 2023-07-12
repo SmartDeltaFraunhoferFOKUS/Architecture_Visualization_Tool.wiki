@@ -1,6 +1,14 @@
 Welcome to the Architecture_Visualization_Tool wiki!
 
-All information relating to the visualization tool can be found here. This includes types of visualizations, database schema, details about workflows, data generation, and more.
+**What the wiki contains:** All information relating to the visualization tool can be found here. This includes types of currently supported visualizations, database schema, data generation, data types, and more.
+
+**What the wiki does not contain:** Instructions on how to run the application or setup info. For this, please follow the relevant readmes listed below.
+
+* Overview of the app and how to run a pre-pared demo using docker-compose: Please find readme [here].(https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool#readme)  
+* Setting up the data analysis and population tool: Please find readme [here].(https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/Data_analysis_tool/README.md)  
+* Setting up the visualization dashboard: Please find readme [here].(https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/blob/master/Visualization_dashboard/README.md)  
+
+With this out of the way, lets view the application itself -- from the inside
 
 Please follow the links below for relevant information:
 > 1. The data analysis and population tool.
