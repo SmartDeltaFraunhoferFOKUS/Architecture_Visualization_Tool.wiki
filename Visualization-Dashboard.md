@@ -53,7 +53,7 @@ The Dashboard tab provides an interactive environment where users are able to vi
 
 ![combobox_folders](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/958e7b5e-06af-4125-9a21-3ebbcd9bb9e0)
 
-The combo box lists all processed folders from the database. Users can select the desired folder to view processed files and their related visualizations. By default, the most recently processed folder is selected.  
+The combo box lists all processed folders from the database. Users can select the desired folder to view processed files within them. By default, the most recently processed folder is selected.  
 
 #### 3.1.2. File-level and Folder-level views.
 
@@ -64,7 +64,7 @@ The selection of a folder populates file-level [5] and folder-level views [6] in
 The file-level view incorporates all the diagrams that are generated per-file level, along with a file list grid-view [7]. Below is a brief descripton of various components available in the file-level view:
 
 ###### File-list grid view:
-The file-list grid view shows all files within the selected folder with their metadata. The file-list grid view has following columns:
+The file-list grid view shows all files within the selected folder with their metadata. The file-list grid view has the following columns:
   1. *Fileid*: A unique id generated for each file during data discovery by the data analysis tool. 
   2. *File name*: Name of the file
   3. *Created date*: File created date
@@ -80,4 +80,14 @@ Upon selection of a file from the grid, a run-time view is generated below the g
 For instance, the figure below shows the run-time view of a Knuth elevator operation captured by the selected log file. 
 ![sequence_diagram](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/aaee4b36-580e-4808-9268-b4e5645619e9)
 
+The diagram is created using a Javascript-based tool called [mermaid](https://mermaid.js.org/).
 
+###### State coverage heatmap:
+The state coverage heatmap shows a matrix of state transitions taken place within a particular run of a state machine. The diagram is generated using [Plotly](https://plotly.com/)   
+
+screenshot pending!!
+
+##### 3.1.2.1. Folder-level view:
+Folder-level views contain diagrams that are not related to an individual file but instead, the diagrams encapsulate information provided by all files within the selected folder. Currently, this view only contains the Heatmap similarity matrix which shows the similarity score between each file within the folder via a heatmap.
+
+screenshot pending!!
