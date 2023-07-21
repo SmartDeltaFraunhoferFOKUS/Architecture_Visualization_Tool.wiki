@@ -6,7 +6,7 @@ This page provides an overview of the different types of visualizations availabl
 
    a. [The Dashboard tab](#31-the-dashboard-tab)
 
-   b. [The Settings tab](#a-the-dashboard-tab)
+   b. [The Settings tab](#32-the-settings-tab)
 
 1. Further development?
 
@@ -93,3 +93,14 @@ Folder-level views contain diagrams that are not related to an individual file b
 <img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/af1f1376-5203-470f-a9ba-800bbc1348a6" width="500" height="280">
 
 Each of these diagrams are helpful in visualizing the runtime behavior of a machine and aid in fault diagnosis. For example, when a fault occurs, the corresponding log file can be analyzed, allowing users to observe the sequence of events graphically via the sequence diagram. Additionally, the similarity matrix facilitates the identification of similar heatmaps from previous occurrences, aiding in the discovery of similar faults. The state coverage heatmap then enables a detailed comparison of these similar files, individually assessing which states were more frequently visited during problematic runs. As a result, these diagrams provide valuable insights for initial quality control, effectively localizing faults and supporting the diagnostic process.
+
+#### 3.2. The Settings tab
+Contains **User Settings** and **Database Settings**
+
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/fed083eb-b27e-4725-9f49-8cd141d2df91" width="350" height="450">
+
+
+The current version does not allow to change any setting. However, the plan to include features to switch data sources and users. For instance, the current datastore is MySQL which cannot be altered; however, we plan to extend the app to also accept other data sources like JSON files or other databases as well. This tab would then be used to control the data source for the dashboard.
+
+Similarly, the current dashboard does not have a concept of individual users. However, we will include a feature to have personalized dashboards for registered users. 
+ 
