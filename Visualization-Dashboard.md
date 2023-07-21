@@ -8,7 +8,7 @@ This page provides an overview of the different types of visualizations availabl
 
    b. [The Settings tab](#32-the-settings-tab)
 
-1. Further development?(#4-dashboard-as-a-web-application)
+1. [Further development?](#4-further-development)
 
 ### 1. Dashboard as a web application
 ***
@@ -104,5 +104,5 @@ The current version does not allow to change any setting. However, the plan to i
 
 Similarly, the current dashboard does not have a concept of individual users. However, we will include a feature to have personalized dashboards for registered users. 
  
-### 4. Dashboard as a web application
-This dashboard is still under active development. New features and architectural views will be added overtime.
+### 4. Further Development
+This dashboard is still under active development. New features and architectural views will be added over time.
