@@ -85,9 +85,11 @@ The diagram is created using a Javascript-based tool called [mermaid](https://me
 ###### State coverage heatmap:
 The state coverage heatmap shows a matrix of state transitions taken place within a particular run of a state machine. The diagram is generated using [Plotly](https://plotly.com/)   
 
-screenshot pending!!
+![image](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/3421cbb1-20c0-4227-a4fd-2c740d6e65f4)
 
 ##### 3.1.2.1. Folder-level view:
 Folder-level views contain diagrams that are not related to an individual file but instead, the diagrams encapsulate information provided by all files within the selected folder. Currently, this view only contains the Heatmap similarity matrix which shows the similarity score between each file within the folder via a heatmap.
 
-screenshot pending!!
+![image](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/af1f1376-5203-470f-a9ba-800bbc1348a6)
+
+Each of these diagrams are helpful in visualizing the runtime behavior of a machine and aid in fault diagnosis. For example, when a fault occurs, the corresponding log file can be analyzed, allowing users to observe the sequence of events graphically via the sequence diagram. Additionally, the similarity matrix facilitates the identification of similar heatmaps from previous occurrences, aiding in the discovery of similar faults. The state coverage heatmap then enables a detailed comparison of these similar files, individually assessing which states were more frequently visited during problematic runs. As a result, these diagrams provide valuable insights for initial quality control, effectively localizing faults and supporting the diagnostic process.
