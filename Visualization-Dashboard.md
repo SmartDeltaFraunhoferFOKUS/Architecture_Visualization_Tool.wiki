@@ -36,13 +36,13 @@ One of the properties of Streamlit is that whenever anything changes in the UI, 
 
 The dashboard offers a tabbed view to provide an intuitive navigation across different types of visualization components and configurations. The diagram below shows the landing page.
 
-![main_ui_new](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/32299681-26c2-4185-a159-0c7f3260a1f8)
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/32299681-26c2-4185-a159-0c7f3260a1f8" width="780" height="450">
 
 As can be seen from the diagram. There are three main tabs: Dashboard [1], Settings [2], and About [3]. *Settings* provides details about database connection and currently connected user. More details about this on a separate [section]. 
 
 The *About* tab provides details like the version number and the link to the development repository on GitHub. Below is a sample screenshot from this tab.
 
-![about](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/442f1b19-8a22-435b-b361-72012897e274)
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/442f1b19-8a22-435b-b361-72012897e274" width="250" height="170">
 
 Perhaps, the most important tab, which shows the visualization components, is the dashboard tab. The details about this are in the following section. 
 
@@ -51,7 +51,7 @@ The Dashboard tab provides an interactive environment where users are able to vi
 
 #### 3.1.1. Folder selection combo box.
 
-![combobox_folders](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/958e7b5e-06af-4125-9a21-3ebbcd9bb9e0)
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/958e7b5e-06af-4125-9a21-3ebbcd9bb9e0" width="300" height="130">
 
 The combo box lists all processed folders from the database. Users can select the desired folder to view processed files within them. By default, the most recently processed folder is selected.  
 
@@ -78,18 +78,18 @@ Users can select a single file at a time to view its related diagrams. The purpo
 Upon selection of a file from the grid, a run-time view is generated below the grid. This view shows interaction among various components within the system captured by the selected log file in the form of a sequence diagram. 
 
 For instance, the figure below shows the run-time view of a Knuth elevator operation captured by the selected log file. 
-![sequence_diagram](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/aaee4b36-580e-4808-9268-b4e5645619e9)
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/aaee4b36-580e-4808-9268-b4e5645619e9" width="650" height="550">
 
 The diagram is created using a Javascript-based tool called [mermaid](https://mermaid.js.org/).
 
 ###### State coverage heatmap:
 The state coverage heatmap shows a matrix of state transitions taken place within a particular run of a state machine. The diagram is generated using [Plotly](https://plotly.com/)   
 
-![image](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/3421cbb1-20c0-4227-a4fd-2c740d6e65f4)
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/3421cbb1-20c0-4227-a4fd-2c740d6e65f4" width="500" height="280">
 
 ##### 3.1.2.1. Folder-level view:
 Folder-level views contain diagrams that are not related to an individual file but instead, the diagrams encapsulate information provided by all files within the selected folder. Currently, this view only contains the Heatmap similarity matrix which shows the similarity score between each file within the folder via a heatmap.
 
-![image](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/af1f1376-5203-470f-a9ba-800bbc1348a6)
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/af1f1376-5203-470f-a9ba-800bbc1348a6" width="500" height="280">
 
 Each of these diagrams are helpful in visualizing the runtime behavior of a machine and aid in fault diagnosis. For example, when a fault occurs, the corresponding log file can be analyzed, allowing users to observe the sequence of events graphically via the sequence diagram. Additionally, the similarity matrix facilitates the identification of similar heatmaps from previous occurrences, aiding in the discovery of similar faults. The state coverage heatmap then enables a detailed comparison of these similar files, individually assessing which states were more frequently visited during problematic runs. As a result, these diagrams provide valuable insights for initial quality control, effectively localizing faults and supporting the diagnostic process.
