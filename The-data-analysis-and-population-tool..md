@@ -12,8 +12,8 @@ The run-time view shows interaction among various components captured by a log f
 Storing these diagrams in textual form provides the flexibility of storing them in any medium and producing graphical representation when necessary. Currently, the mermaid statements are stored in the db in the *tbl_viz_seqdiagram* table
 
 #### 2. State-Coverage matrix
-The state coverage heatmap counts the number of times each state was visited during a particular run. Based on this, a pandas dataframe is constructed which is then stored in tbl_viz_heatmaps. These matrices can later be used to draw visualizations like heatmaps. This is done for each file in the input folder.
+The state coverage heatmap counts the number of times each state was visited during a particular run. Based on this, a pandas dataframe is constructed which is then stored in *tbl_viz_heatmaps*. These matrices can later be used to draw visualizations like heatmaps. This is done for each file in the input folder.
 
 #### 3. Similarity matrix of heatmaps
 
-Each matrix generated in 2. is then subjected to a pair-wise comparison. We compute the cosine similarity between each of the matrices to compute another matrix whose each element represents the similarity between any given two heatmaps. This is done for all files in a folder. Thus, a single similarity matrix of heatmaps is computed from the given input folder.
+Each matrix generated in 2. is then subjected to a pair-wise comparison. We compute the cosine similarity between each of the matrices to compute another matrix whose each element represents the similarity between any given two heatmaps. This is done for all files in a folder. Thus, a single similarity matrix of heatmaps is computed from the given input folder. The pandas dataframe is then stored in *tbl_viz_simheatmaps* table.
