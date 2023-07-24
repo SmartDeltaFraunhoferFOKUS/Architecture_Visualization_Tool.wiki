@@ -14,6 +14,6 @@ Instructions on how to run the application, setup info, or overall workflows. Fo
 With this out of the way, lets view the application itself -- from the inside
 
 Please follow the links below for relevant information:
-> 1. The data analysis and population tool.
+> 1. [The data analysis and population tool](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/wiki/The-data-analysis-and-population-tool.).
 > 2. [Visualization dashboard](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/wiki/Visualization-Dashboard)
 > 3. [Database schema](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/wiki/Database-Schema).
