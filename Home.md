@@ -1,4 +1,4 @@
-## Welcome to the Architecture analysis and visualization tool wiki!
+## Welcome to the Architecture Analysis and Visualization Tool wiki!
 
 #### **What the wiki contains:** 
 All information relating to the visualization tool can be found here. This includes types of currently supported visualizations, database schema, data generation, data types, and more.
