@@ -1,6 +1,8 @@
 :construction: The page is under development and may not contain all information.
 
-The data analysis module takes a folder containing one or more log files as input. The log files contain data from state machine executions as input i.e. they consist of a sequence of state transitions, along with the events that cause them. Currently, for prototyping, we are using logs from Knuth Elevator operations and simple calculator operations as mock data. You can find sample log files [here](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/tree/master/Data_analysis_tool/dualstackLogs).
+The data analysis module takes a folder containing one or more log files as input. The log files contain data from state machine executions as input i.e. they consist of a sequence of state transitions, along with the events that cause them. 
+
+Currently, for prototyping, we are using logs from Knuth Elevator operations and simple calculator operations as mock data. You can find sample log files [here](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/tree/master/Data_analysis_tool/dualstackLogs).
 
 Each of these files are analyzed individually. The folder information is then stored in the database in the *tbl_ex_folderinfo* table, while the file level information which contains the metadata of the file is stored in *tbl_ex_fileinfo*  table.
 
