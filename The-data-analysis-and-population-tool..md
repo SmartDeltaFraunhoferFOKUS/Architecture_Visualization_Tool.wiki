@@ -5,7 +5,7 @@ Each of these files are analyzed individually. The folder information is then st
 From the parsed information, three distinct views are computed: 
 
 #### 1. Run-time view 
-The run-time view shows interaction among various components captured by a log file in the form of a sequence diagram. The diagram is computed in the form of Mermaid Statements. [Mermaid](https://mermaid.js.org/intro/) is a java-script-based tool that converts textual descriptions into UML diagrams. A sample mermaid statement, along with the corresponding diagram is as below:
+The run-time view shows interaction among various components captured by a log file in the form of a sequence diagram. The diagram is computed as a sequence of Mermaid Statements. [Mermaid](https://mermaid.js.org/intro/) is a java-script-based tool that converts textual descriptions into UML diagrams. A sample mermaid statement, along with the corresponding diagram is as below:
 
 <img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/b5593466-8ae2-4619-8a1b-5d7e7211a5b2" width="600" height="350">
 
