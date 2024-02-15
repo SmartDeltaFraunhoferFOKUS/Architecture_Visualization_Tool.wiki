@@ -104,7 +104,7 @@ This view illustrates the relationship among state machines based on the shared 
 
 The diagram is interactive, each of the files can be clicked to generate a state machine diagram.
 
-<img src= "https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/409601d6-da3d-4bbe-9656-3ca3b8033296" width="450" height="450">
+<img src= "https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/409601d6-da3d-4bbe-9656-3ca3b8033296" width="450" height="350">
 
 Each of these diagrams are helpful in visualizing the runtime behavior of a machine and aid in fault diagnosis. For example, when a fault occurs, the corresponding log file can be analyzed, allowing users to observe the sequence of events graphically via the sequence diagram. Additionally, the similarity matrix facilitates the identification of similar heatmaps from previous occurrences, aiding in the discovery of similar faults. The state coverage heatmap then enables a detailed comparison of these similar files, individually assessing which states were more frequently visited during problematic runs. As a result, these diagrams provide valuable insights for initial quality control, effectively localizing faults and supporting the diagnostic process.
 
