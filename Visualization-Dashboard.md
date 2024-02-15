@@ -111,7 +111,7 @@ Each of these diagrams are helpful in visualizing the runtime behavior of a mach
 #### 3.2. The Settings tab
 Contains **User Settings** and **Database Settings**
 
-<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/67c1c267-dd42-40c4-8f65-4ee0882a4999" width="350" height="200">
+<img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/5da80ec2-ff52-4da3-bf40-06fdf73493c4" width="350" height="200">
 
 The current version does not allow to change any setting. However, the plan to include features to switch data sources and users. For instance, the current datastore is MySQL which cannot be altered; however, we plan to extend the app to also accept other data sources like JSON files or other databases as well. This tab would then be used to control the data source for the dashboard.
 
