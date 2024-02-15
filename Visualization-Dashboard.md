@@ -87,14 +87,14 @@ The state coverage heatmap shows a matrix of state transitions taken place withi
 
 <img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/3421cbb1-20c0-4227-a4fd-2c740d6e65f4" width="500" height="280">
 
-##### 3.1.2.1. Folder-level view:
+##### 3.1.2.2. Folder-level view:
 Folder-level views contain diagrams that are not related to an individual file but instead, the diagrams encapsulate information provided by all files within the selected folder. Currently, this view only contains the Heatmap similarity matrix which shows the similarity score between each file within the folder via a heatmap.
 
 <img src="https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/af1f1376-5203-470f-a9ba-800bbc1348a6" width="500" height="280">
 
 In the above diagram, each element of the matrix depicts the degree of similarity between two files. The more the values are close to one, the more the files are similar. Completely different files have 0 similarity.
 
-###### Events-flow diagram: 
+##### 3.1.2.3. Events-flow diagram: 
 
 This view illustrates the relationship among state machines based on the shared events. Users can drag and drop multiple ceps files into the input widget in the UI. These input files are then processed to derive both outgoing and incoming events associated with the state machines defined by each ceps file. The resulting diagram displays state machines as nodes and uses event connections as edges. 
 
