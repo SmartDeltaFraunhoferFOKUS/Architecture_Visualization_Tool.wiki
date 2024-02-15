@@ -94,6 +94,13 @@ Folder-level views contain diagrams that are not related to an individual file b
 
 In the above diagram, each element of the matrix depicts the degree of similarity between two files. The more the values are close to one, the more the files are similar. Completely different files have 0 similarity.
 
+###### Events-flow diagram: 
+
+This view illustrates the relationship among state machines based on the shared events. Users can drag and drop multiple ceps files into the input widget in the UI. These input files are then processed to derive both outgoing and incoming events associated with the state machines defined by each ceps file. The resulting diagram displays state machines as nodes and uses event connections as edges. 
+
+
+![figure4_event_flow_diagram](https://github.com/SmartDeltaFraunhoferFOKUS/Architecture_Visualization_Tool/assets/33551684/52e0c741-811f-4a07-b5c0-643707b883aa)
+
 Each of these diagrams are helpful in visualizing the runtime behavior of a machine and aid in fault diagnosis. For example, when a fault occurs, the corresponding log file can be analyzed, allowing users to observe the sequence of events graphically via the sequence diagram. Additionally, the similarity matrix facilitates the identification of similar heatmaps from previous occurrences, aiding in the discovery of similar faults. The state coverage heatmap then enables a detailed comparison of these similar files, individually assessing which states were more frequently visited during problematic runs. As a result, these diagrams provide valuable insights for initial quality control, effectively localizing faults and supporting the diagnostic process.
 
 #### 3.2. The Settings tab
